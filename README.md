@@ -6,11 +6,11 @@
 <img align="right" alt="coding" width="400" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExeHZyZXQybHB2ZGR3ZjZzdGU3YW0xZGtoeTZwbWZsNjBxa2dpdjk2dyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/78XCFBGOlS6keY1Bil/giphy.gif">
 
 
-- 🔭 I’m a  **Researcher -IOT(Sensors),Machine Learning,Reinforcement Learning**
-- 🌱 I’m currently learning **JAVA DSA**
-- 💬 Ask me about **C Programming Language, C++,Devops(Docker,AWS,Gitlab)**
+- 🔭 I’m a  **Young Researcher & Founder, Invantra Labs**
+- 🌱 I’m currently learning **Artifcial Intelligence(ANN), PSO-ANN**
+- 💬 Ask me about **IOT(Sensors), Machine Learning, Deep Learning**
 - 📫 How to reach me **245ics052@gbu.ac.in**
-- 🏆HACKATHON WINNER - 🥇PACS HACKATHON
+- 🏆Award & Achievements - 🥇PACS HACKATHON, Awarded Dr.BR Ambedkar National Award 2026  
 -   SmartEarth'25 Hackathon @Nazarbayev University (Kazakhstan) Finalist
   <div align="center"> 
   <a href="mailto:utkrisht207@gmail.com">
