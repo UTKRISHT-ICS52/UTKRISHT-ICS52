@@ -10,7 +10,7 @@
 - 🌱 I’m currently learning **Artifcial Intelligence(ANN), PSO-ANN**
 - 💬 Ask me about **IOT(Sensors), Machine Learning, Deep Learning**
 - 📫 How to reach me **245ics052@gbu.ac.in**
-- 🏆Award & Achievements - 🥇PACS HACKATHON, Awarded Dr.BR Ambedkar National Award 2026  
+- 🏆Award & Achievements - 🥇PACS HACKATHON, Awarded Dr.BR Ambedkar National Award 2026 on Sugam   
 -   SmartEarth'25 Hackathon @Nazarbayev University (Kazakhstan) Finalist
   <div align="center"> 
   <a href="mailto:utkrisht207@gmail.com">
